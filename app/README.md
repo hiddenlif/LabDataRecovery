@@ -2,7 +2,7 @@
 
 A local scientific application for screening panels, paired assay comparisons, batch stability studies, and rare-event qualification. It keeps imported study revisions, analysis settings, review decisions, and exported reports connected.
 
-Research software for reproducible scientific analysis and review. Included studies are synthetic demonstrations. Development is AI-assisted and backed by executable checks. The application is not a validated laboratory system or a clinical decision tool.
+Research software for reproducible scientific analysis and review. Included studies are synthetic demonstrations. Development is backed by executable checks. The application is not a validated laboratory system or a clinical decision tool.
 
 ## Run an example
 
