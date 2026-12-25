@@ -33,27 +33,36 @@ flowchart LR
 
 Not included: the reference solution and the verifier. Every repair is checked against independent evidence histories, so a passing public test run does not establish that the task is solved.
 
+## Package status
+
+| Check | Where it lives | What it tells you |
+|---|---|---|
+| Public tests in `app/tests/` | This repository | The checkout installs and its documented behaviors run. A pass does **not** show that the repair is done. |
+| Independent evidence histories | Private verifier | Whether a submitted repair is correct |
+
+This repair exercise intentionally starts with a faulty application.
+
 ## Run
 
-Python 3.12 or newer. From `app/`:
+**Before running recovery, copy the supplied incident database to a new, unused location.** Keep the original unchanged and choose a separate, unused backup destination.
+
+Run the public tests with Python 3.12 or newer from `app/`:
 
 ```sh
 uv sync --frozen
 uv run pytest
 ```
 
-Or with Docker:
+To run the example analysis with Docker, start from the repository root.
 
 ```sh
 docker build -t lab-data-recovery app
 docker run --rm --network none lab-data-recovery analyze /app/examples/screening.json
 ```
 
-Use a copy of the incident database when trying the recovery command. Applying recovery needs a new backup destination.
-
 ## Reference solution and verifier
 
-The reference solution and the verifier, which holds the private fixtures, the executable checks and the grading code, are not in this repository. They are kept in the private repository `science-task-solutions`, in the `LabDataRecovery/` folder, together with a script that runs the verifier on a candidate.
+The reference solution, held-out cases and grading code remain private. The public package contains only the materials intended for participants.
 
 ## Review boundaries
 
