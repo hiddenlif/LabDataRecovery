@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="356" viewBox="0 0 640 356" role="img" aria-label="The incident database is a synthetic SQLite file. Work on a copy. The verifier stays private.">
+<title>The incident database is a synthetic SQLite file. Work on a copy. The verifier stays private.</title>
+<rect x="0" y="0" width="640" height="356" rx="0" fill="#101D2C"/>
+<text x="28" y="49" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0.5" font-size="27" fill="#d0b1a6">RECOVERY EXERCISE</text>
+<path d="M28 71L612 71" stroke="#384B5D" stroke-width="1" fill="none"/>
+<text x="26" y="133" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0" font-size="49" fill="#F3F4F8">Incident database</text>
+<text x="28" y="178" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0" font-size="30" fill="#B2C0CF">Use a copy of study.db</text>
+<path d="M28 205L612 205" stroke="#384B5D" stroke-width="1" fill="none"/>
+<text x="26" y="267" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0" font-size="49" fill="#F3F4F8">Public tests</text>
+<text x="28" y="312" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0" font-size="30" fill="#B2C0CF">Private verifier excluded</text>
+</svg>

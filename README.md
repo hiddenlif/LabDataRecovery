@@ -1,8 +1,24 @@
-# AI Evaluation Task: Laboratory Data Recovery
+<h1>
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/cover-dark.svg">
+  <img src="docs/repository/cover.svg" width="100%" alt="AI Evaluation Task: Laboratory Data Recovery. Schematic. A strip of records tears, leaving dashed gaps and a loose fragment. An open circle marks the tick where the strip resumes.">
+</picture>
+</h1>
+
+<p align="center"><a href="app/ISSUE.md"><b>Incident</b></a> · <a href="TASK.md"><b>Task</b></a> · <a href="#run"><b>Run</b></a> · <a href="#review-boundaries"><b>Limits</b></a></p>
 
 Repair a Python/SQLite research application so that corrected evidence, queued analyses, historical reports and recovery from incomplete migrations all agree.
 
-This is a self-contained programming task for scientific data analysis. The application, measurements and incident histories are synthetic; the studies, instruments and sites are invented.
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/guide-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/guide-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/guide-dark.svg">
+  <img src="docs/repository/guide.svg" width="100%" alt="The incident database is a synthetic SQLite file. Work on a copy. The verifier stays private.">
+</picture>
+
+**Use a copy of the [incident database](app/examples/recovery-incident/study.db).** The application and its history are synthetic. All studies, instruments and sites are fictional.
 
 ## Engineering problem
 
